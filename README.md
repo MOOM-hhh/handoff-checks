@@ -35,4 +35,8 @@
 
     python -m unittest -v
 
+## 可复用的 Skills
+
+[按用途浏览 Skills 目录](skills/README.md)，其中包括纸雕 PPT 的制作方法和可编辑示例。
+
 [MIT 许可证](LICENSE)

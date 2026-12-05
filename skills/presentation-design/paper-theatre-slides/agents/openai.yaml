@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸雕微缩剧场 PPT"
+  short_description: "把纸雕场景、时间轴与可编辑文字组合成适合放映的杂志风格演示文稿"
+  default_prompt: "使用 $paper-theatre-slides 将我的大纲做成可编辑的中文纸雕 PPT，并为关键流程设计串联文字的图案。"
